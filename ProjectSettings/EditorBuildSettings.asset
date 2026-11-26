@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 4109abf5aeaebf049a9638ba62d2aa49
+  - enabled: 1
+    path: Assets/Scenes/Level_01.unity
+    guid: a2833eb43895d7c45b72ca407646a859
+  - enabled: 1
+    path: Assets/Scenes/Level_02.unity
+    guid: 26734433b2c3d6744b203bb26ee991ca
+  - enabled: 1
+    path: Assets/Scenes/Level_03.unity
+    guid: 2016b79708cf1174ea70e90401a38136
+  - enabled: 1
+    path: Assets/Scenes/Level_04.unity
+    guid: 2adb82c22cb9a7043969ea43edf93e2b
+  - enabled: 1
+    path: Assets/Scenes/Level_05.unity
+    guid: 8b817be801e786d4dbd7fd753460453e
+  - enabled: 1
+    path: Assets/Scenes/Level_06.unity
+    guid: f0fa1b1960620e749bfe52c18f1cd374
+  - enabled: 1
+    path: Assets/Scenes/Level_07.unity
+    guid: 7a60be176d4084940a8bc063f8e93292
+  - enabled: 1
+    path: Assets/Scenes/Level_08.unity
+    guid: 7549a211b4d85ef438182b9fb791d16f
+  - enabled: 1
+    path: Assets/Scenes/Level_09.unity
+    guid: 502d97011bf3393449da1d4b564d5541
+  - enabled: 1
+    path: Assets/Scenes/Level_10.unity
+    guid: f06858fc838be14478b090e93738bad7
+  - enabled: 1
+    path: Assets/Scenes/Level_11.unity
+    guid: 20669442c02f7e24c91c55c7577a4adb
+  - enabled: 1
+    path: Assets/Scenes/Level_12.unity
+    guid: fc2ec634cf862b84baca21bffe30e0fb
+  - enabled: 1
+    path: Assets/Scenes/Level_13.unity
+    guid: 46bdc5fbd4d66254db7fcc2cf700283d
+  - enabled: 1
+    path: Assets/Scenes/Level_14.unity
+    guid: 5a0cf77b5ad192341a57b59cf8d0da99
+  - enabled: 1
+    path: Assets/Scenes/Level_15.unity
+    guid: e4ffb3bdb4a1a944daf862d87f0e05d1
+  - enabled: 1
+    path: Assets/Scenes/Level_16.unity
+    guid: 1ec080d112bd1024e9a96223501cd6c4
+  - enabled: 1
+    path: Assets/Scenes/Level_17.unity
+    guid: b4fc81d66a1b30744b075a27f3dd7342
+  - enabled: 1
+    path: Assets/Scenes/Level_18.unity
+    guid: f6258121b2c778140ab1bff61f8e3718
+  - enabled: 1
+    path: Assets/Scenes/Level_19.unity
+    guid: 5c0ac9cd8d3e76c429dc7a028cbfd305
+  - enabled: 1
+    path: Assets/Scenes/Level_20.unity
+    guid: e7ee597d8d2b34940b8f2cc004894cbb
+  - enabled: 1
+    path: Assets/Scenes/Coop_01.unity
+    guid: fcaac4178355d7d42abf11b7630cdaa3
+  - enabled: 1
+    path: Assets/Scenes/Coop_02.unity
+    guid: e5dd39aabec04c643bcd6562d32edd7c
+  - enabled: 1
+    path: Assets/Scenes/Coop_03.unity
+    guid: dd6483fedabc2d243b2fc53103ce1633
+  - enabled: 1
+    path: Assets/Scenes/Coop_04.unity
+    guid: 904407b1c1a7fed43981c983ec053d2b
+  - enabled: 1
+    path: Assets/Scenes/Coop_05.unity
+    guid: da24ac90abb8b8a469ec9ac8d0a35a7a
+  - enabled: 1
+    path: Assets/Scenes/Coop_06.unity
+    guid: d2d0ba6993ed5594496a26257b219df4
+  - enabled: 1
+    path: Assets/Scenes/Coop_07.unity
+    guid: 318fc4bf7f7ceb44e87cef8726de74fc
+  - enabled: 1
+    path: Assets/Scenes/Coop_08.unity
+    guid: 619b9d04978df0d439a8eccce49b7b67
+  - enabled: 1
+    path: Assets/Scenes/Coop_09.unity
+    guid: 6375a9aef0d461c49a89875a031d17a7
+  - enabled: 1
+    path: Assets/Scenes/Coop_10.unity
+    guid: 84eece4e36b25f0478552782dd913495
+  - enabled: 1
+    path: Assets/Scenes/Coop_11.unity
+    guid: cd20b02f7d5238b42951e23e07728812
+  - enabled: 1
+    path: Assets/Scenes/Coop_12.unity
+    guid: e69171c051a481f458859fa8448fe03b
+  - enabled: 1
+    path: Assets/Scenes/Coop_13.unity
+    guid: 2ede7a1393cc5ee49b98c26186c0d57b
+  - enabled: 1
+    path: Assets/Scenes/Coop_14.unity
+    guid: 417fe99f36cf0c6438e616215cd7c0bc
+  - enabled: 1
+    path: Assets/Scenes/Coop_15.unity
+    guid: 4718b81f0d7c14141b86f72087373c31
+  - enabled: 1
+    path: Assets/Scenes/Coop_16.unity
+    guid: e94dd19d8393ffe498a5d551877687cf
+  - enabled: 1
+    path: Assets/Scenes/Coop_17.unity
+    guid: 87d872738699a7d45b18f7ad0ae87b2e
+  - enabled: 1
+    path: Assets/Scenes/Coop_18.unity
+    guid: 29117d020fae1aa479701cd9b250ff6c
+  - enabled: 1
+    path: Assets/Scenes/Coop_19.unity
+    guid: 5064b55ebb35feb4195d96f0226dd967
+  - enabled: 1
+    path: Assets/Scenes/Coop_20.unity
+    guid: b5bff69c6459bb348b5344bc7093fe5b
+  - enabled: 1
+    path: Assets/Scenes/Coop_21.unity
+    guid: 667f2839a41a5b140bdf2b83c40e6d15
+  - enabled: 1
+    path: Assets/Scenes/Coop_22.unity
+    guid: fb231545e24642d439479e2aadc8af44
+  - enabled: 1
+    path: Assets/Scenes/Coop_23.unity
+    guid: 1d4219db9974bdc42ac3893af0e13b59
+  - enabled: 1
+    path: Assets/Scenes/Coop_24.unity
+    guid: d7ed1e9f6f223554a845560a49389f1d
+  - enabled: 1
+    path: Assets/Scenes/Coop_25.unity
+    guid: cbed4ad12262d4148b68ef234e0774f1
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
