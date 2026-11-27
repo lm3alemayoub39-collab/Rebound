@@ -4,7 +4,7 @@
 
 A fast-paced 2D bounce/platform game built in **Unity 6.6**. The original single-player campaign now includes local split-screen, real online multiplayer with Unity Netcode, global rankings and a 25-chamber co-op campaign.
 
-> **This is a personal, non-commercial project made by AyouDev. Commercial use is not permitted — see [LICENSE](LICENSE).**
+> **This is a personal, non-commercial project made by AyouDev (lm3alemayoub39-collab). Commercial use is not permitted — see [LICENSE](LICENSE).**
 
 ## Features
 
